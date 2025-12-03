@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIVERO L&M</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">VIVERO L&M</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre-mi" class="nav-btn">SOBRE MÍ</a></li>
+                <li><a href="#servicios" class="nav-btn">SERVICIOS</a></li>
+                <li><a href="#productos" class="nav-btn">PRODUCTOS</a></li>
+                <li><a href="#colecciones" class="nav-btn">COLECCIONES</a></li>
+                <li><a href="#clientes" class="nav-btn">CLIENTES</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Cultivando naturaleza,<br>creando hogares verdes</h1>
+            <p>Sé el cambio que quieres ver en el mundo</p>
+            <a href="#contacto" class="btn-primary">CONTACTAR</a>
+        </section>
+
+        
+        <section id="sobre-mi" class="hidden-section sobre-mi-section">
+            <h2>Sobre Mí</h2>
+            <p>
+                En <strong>Vivero L&M</strong>, nuestra pasión por la naturaleza y el crecimiento de las plantas nos impulsa a ofrecerte lo mejor de jardinería y paisajismo. Fundado en el año 2023, nuestro vivero se especializa en cultivar.
+            </p>
+        </section>
+
+
+        
+        <section id="servicios" class="hidden-section servicios-section">
+            <h2>Servicios</h2>
+                <img src="assets/servicios.jpg">
+            <p>
+                <li>Provisión de una amplia gama de plantas, desde ornamentales y flores hasta árboles frutales y plantas nativas.</li>
+                <li>Orientación sobre el cuidado de plantas, selección de especies adecuadas para diferentes climas y suelos, y técnicas de cultivo.</li>
+                <li>Servicio de diseño de jardines y espacios verdes, incluyendo la selección y disposición de plantas para crear ambientes estéticamente agradables y funcionales.</li>
+                <li>Servicios de trasplante, poda y cuidado continuo para garantizar la salud y crecimiento óptimo de las plantas.</li>
+                <li>Venta de productos complementarios como macetas, sustratos, abonos, fungicidas y herramientas de jardinería.</li>
+            </p>
+        </section>
+
+
+        
+        <section id="productos" class="hidden-section productos-section">
+            <h2>Productos</h2>
+            <div class="productos-grid">
+                <div class="producto-card">
+                    
+                    <h3>Plantas</h3>
+                    <img src="assets/plantas.jpg">
+                    <p>Amplia gama adaptada a distintos climas y necesidades, desde ornamentales hasta medicinales y aromáticas.</p>
+                </div>
+
+                <div class="producto-card">
+                    <h3>Desinfectantes</h3>
+                    <img src="assets/desinfectantes.jpg">
+                    <p>Para limpieza profunda, eliminando bacterias, hongos y virus en hogar, jardín o espacios comerciales.</p>
+                </div>
+                
+                <div class="producto-card">
+                    <h3>Fungicidas</h3>
+                    <img src="assets/fungicidas.jpg">
+                    <p>Previenen y tratan enfermedades fúngicas, protegiendo tus cultivos y promoviendo un crecimiento saludable.</p>
+                </div>
+
+                <div class="producto-card">
+                    <h3>Herramientas</h3>
+                    <img src="assets/herramientas.jpg">
+                    <p>Palas, rastrillos, tijeras y mangueras de alta calidad para el cuidado de tus plantas y jardines.</p>
+                </div>
+
+                <div class="producto-card">
+                    <h3>Materos</h3>
+                    <img src="assets/materos.jpg">
+                    <p>Macetas en diferentes tamaños y estilos, combinando funcionalidad con estética.</p>
+                </div>
+
+                
+            </div>
+        </section>
+
+
+        <section id="colecciones" class="hidden-section">
+            <h2>Colecciones</h2>
+            <p>Explora nuestras colecciones exclusivas.</p>
+            <div class="colecciones-grid">
+                <div class="coleccion-card">
+                    <img src="assets/ornamentales.jpg">
+                        <h3>Plantas Ornamentales</h3>
+                        <p>Ideales para embellecer jardines y espacios interiores, aportando color y vida.</p>
+                    </div>
+                    <div class="coleccion-card">
+                        <img src="assets/medicinales.jpg"> 
+                        <h3>Plantas Medicinales</h3>
+                        <p>Con propiedades curativas y beneficios para la salud, cultivadas con cuidado.</p>
+                    </div>
+                    <div class="coleccion-card">
+                        <img src="assets/aromaticas.jpg">
+                        <h3>Plantas Aromáticas</h3>
+                        <p>Aportan fragancia y sabor, perfectas para cocina y ambientación natural.</p>
+                    </div>
+                </div>
+
+        </section>
+
+        <section id="clientes" class="hidden-section">
+            <h2>Clientes</h2>
+            <p>Contáctenos</p>
+            <p>Completa el formulario para registrarte y recibir más información sobre nuestros productos y servicios.</p>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="Ingresa tu correo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu teléfono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Registrarse</button>
+                </form>
+
+        </section>
+    </main>
+
+    
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Vivero L&M</h3>
+                <p>Dirección: Calle 123 #45-67, Bogotá, Colombia</p>
+                <p>Teléfono: +57 300 123 4567  -  Email: contacto@viverolm.com</p>
+            </div>
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <i class="fab fa-facebook-f"></i></a>
+                <i class="fab fa-instagram"></i></a>
+                <i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Vivero L&M. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
